@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\シーン関連">
+      <UniqueIdentifier>{f5f150ba-e4e5-4f44-9dbb-523f2ab0fb79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\シーン関連">
+      <UniqueIdentifier>{2fb82c2c-368d-486d-a39d-bf2b529f48db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\シーン関連\戦闘シーン">
+      <UniqueIdentifier>{a5cac640-ad4e-41eb-9b48-3481f17348cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\シーン関連\戦闘シーン">
+      <UniqueIdentifier>{31df4015-d05d-4023-8b59-6563b527c7fd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SceneManager.cpp">
+      <Filter>ソース ファイル\シーン関連</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SceneTitle.cpp">
+      <Filter>ソース ファイル\シーン関連</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SceneMapSelect.cpp">
+      <Filter>ソース ファイル\シーン関連</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SceneGround.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SceneSky.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SceneSea.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SceneResult.cpp">
+      <Filter>ソース ファイル\シーン関連</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Player.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\EnemyGraphics.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BattleSystem.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\StageTarget.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\StageGraphics.cpp">
+      <Filter>ソース ファイル\シーン関連\戦闘シーン</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Scene.h">
+      <Filter>ヘッダー ファイル\シーン関連</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SceneManager.h">
+      <Filter>ヘッダー ファイル\シーン関連</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SceneTitle.h">
+      <Filter>ヘッダー ファイル\シーン関連</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SceneMapSelect.h">
+      <Filter>ヘッダー ファイル\シーン関連</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SceneGround.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SceneSky.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SceneSea.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SceneResult.h">
+      <Filter>ヘッダー ファイル\シーン関連</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Bullet.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\KeyInput.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Player.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\PlayerType.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\EnemyType.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\EnemyGraphics.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\StageTarget.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\StageGraphics.h">
+      <Filter>ヘッダー ファイル\シーン関連\戦闘シーン</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
